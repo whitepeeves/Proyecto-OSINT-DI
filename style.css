@@ -1,0 +1,19 @@
+button{
+    background-color: transparent;
+    color: #000;
+    cursor: wait; 
+    font-weight: bold;
+
+    padding: 10px 30px;
+    border: 2px solid #000;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+
+
+
+
